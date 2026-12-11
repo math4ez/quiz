@@ -63,3 +63,7 @@ quiz/
 ## Autor
 
 [Matheus Brasil](https://github.com/math4ez) — projeto da Imersão Dev Alura 2025.
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
